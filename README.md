@@ -66,12 +66,13 @@ No exemplo: gesso R$ 28.415,15/ha e enxofre R$ 86.843,13/ha.
 ## Testes
 
 `npm ci` instala as dependências na raiz, e `npm test` roda os testes de cálculo
-e de navegador. O roteiro do teste com pessoas está em
-[Teste de uso.docx](<testes/RECUPERA-SOLO - Teste de uso.docx>).
+e de navegador. Os testes estão em [calc.test.js](testes/calc.test.js) e
+[navegador.spec.js](testes/navegador.spec.js). O roteiro do teste com pessoas está
+em [Teste de uso.docx](<testes/RECUPERA-SOLO - Teste de uso.docx>).
 
 ## Ferramentas
 
-`app_android/gerar_app_android.ps1` usa Node.js, JDK e Android SDK globais quando as versões
+[app_android/gerar_app_android.ps1](app_android/gerar_app_android.ps1) usa Node.js, JDK e Android SDK globais quando as versões
 servem ao build; caso contrário, instala tudo em `app_android/ferramentas`. O SDK global
 só é aceito quando já contém a plataforma, o build-tools e o cmdline-tools
 exigidos, para que nada seja instalado fora do repositório. A pasta fica fora do
@@ -79,27 +80,32 @@ controle de versão.
 
 ## Artigo, dados e registro
 
-- `artigo_cientifico/`: minuta do artigo de usabilidade, em
-  `RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx`.
-- `dados/`: planilha dos testes de usabilidade.
-- `registro_software/`: questionário do INPI em branco e preenchido.
+- Artigo: [RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx](artigo_cientifico/RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx).
+- Planilha dos testes: [Planilha_testes_usabilidade_RECUPERA-SOLO.xlsx](dados/Planilha_testes_usabilidade_RECUPERA-SOLO.xlsx).
+- Questionário do INPI em branco: [Questionario_INPI_registro_programa_de_computador_em_branco.docx](registro_software/Questionario_INPI_registro_programa_de_computador_em_branco.docx).
+- Questionário do INPI preenchido: [Questionario_INPI_registro_programa_de_computador_RECUPERA-SOLO_preenchido.docx](registro_software/Questionario_INPI_registro_programa_de_computador_RECUPERA-SOLO_preenchido.docx).
 
 O artigo atual é a minuta "RECUPERA-SOLO no manejo de solos sódicos: usabilidade e
 verificação do cálculo da necessidade de gesso agrícola".
 
 ## Estrutura
 
-- `codigo_fonte/`: `index.html`, `style.css`, `script.js` e `favicon.svg`, para
-  upload direto e para o APK.
-- `testes/`: unidade, navegador, servidor local, capturas e o roteiro do teste de
-  uso.
-- `comparacao/`: capturas e o `COMPARACAO.md`, com o site do Netlify preservado em
-  `comparacao/site_original/`.
-- `app_android/`: gerador, instruções e APK publicado.
-- `artigo_cientifico/`: minuta do artigo de usabilidade, em
-  `RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx`.
-- `dados/`: planilha dos testes de usabilidade.
-- `registro_software/`: documentação do registro no INPI.
+- `codigo_fonte/`: [index.html](codigo_fonte/index.html),
+  [style.css](codigo_fonte/style.css), [script.js](codigo_fonte/script.js) e
+  [favicon.svg](codigo_fonte/favicon.svg), para upload direto e para o APK.
+- `testes/`: [testes de cálculo](testes/calc.test.js),
+  [testes de navegador](testes/navegador.spec.js),
+  [servidor local](testes/servidor.js) e
+  [roteiro do teste de uso](<testes/RECUPERA-SOLO - Teste de uso.docx>).
+- `comparacao/`: [COMPARACAO.md](comparacao/COMPARACAO.md),
+  [capturas](comparacao/) e [site original](comparacao/site_original/).
+- `app_android/`: [instruções](app_android/README.md),
+  [gerador](app_android/gerar_app_android.ps1) e
+  [APK](https://github.com/pwebufersa/recupera-solo/raw/main/app_android/RECUPERA-SOLO.apk).
+- `artigo_cientifico/`: [minuta do artigo](artigo_cientifico/RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx).
+- `dados/`: [planilha dos testes](dados/Planilha_testes_usabilidade_RECUPERA-SOLO.xlsx).
+- `registro_software/`: [questionário em branco](registro_software/Questionario_INPI_registro_programa_de_computador_em_branco.docx)
+  e [questionário preenchido](registro_software/Questionario_INPI_registro_programa_de_computador_RECUPERA-SOLO_preenchido.docx).
 - Publicação: GitHub Pages, a partir de `codigo_fonte/`, e APK gerado pelo fluxo
   **Aplicativo Android**. iOS exige macOS com Xcode.
 - Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
