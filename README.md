@@ -82,7 +82,7 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 
 ## Artigo, dados e registro
 
-- Artigo, minuta: [recupera_solo_artigo_minuta.docx](artigo_cientifico/recupera_solo_artigo_minuta.docx), original sem alterações.
+- Artigo, original (v0): [recupera_solo_artigo_v0.docx](artigo_cientifico/recupera_solo_artigo_v0.docx), sem alterações.
 - Artigo, versão 1: [recupera_solo_artigo_v1.docx](artigo_cientifico/recupera_solo_artigo_v1.docx), revisão com alterações rastreadas.
 - Artigo, versão 2: [recupera_solo_artigo_v2.docx](artigo_cientifico/recupera_solo_artigo_v2.docx), revisão com alterações rastreadas e comentários de conteúdo.
 - Planilha dos testes: [recupera_solo_testes_usabilidade.xlsx](dados/recupera_solo_testes_usabilidade.xlsx).
@@ -91,7 +91,7 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 - Texto extraído das imagens do SIGAA: [texto_extraido.txt](registro_software/texto_extraido.txt).
 
 O artigo trata da usabilidade do RECUPERA-SOLO e da verificação do cálculo da
-necessidade de gesso agrícola. A minuta permanece como original. A versão 1 traz
+necessidade de gesso agrícola. O arquivo v0 permanece como original. A versão 1 traz
 as alterações rastreadas. A versão 2 acrescenta os comentários de conteúdo, sem
 aceitar as revisões.
 
