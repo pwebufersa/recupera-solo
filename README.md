@@ -108,7 +108,7 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 - [Maria Valdiglezia de Mesquita Arruda](https://repositorio.ufersa.edu.br/items/c819c7b1-e52f-4e1c-9366-c19299c264b1) - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado em Agronomia/Fitotecnia pela UFERSA, pós-doutoranda PDJ/CNPq no PPG Fitotecnia)
 
-### [Discentes do PPMSA (6)](https://sigaa.ufersa.edu.br/sigaa/public/programa/alunos.jsf?lc=pt_BR&id=701)
+### [Discentes do PPMSA (6)](https://ppgmsa.ufersa.edu.br/)
 
 - [Allysson Régis Praxedes Moreira](https://orcid.org/0009-0001-0189-8882) - allysson.moreira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador Reginaldo Gomes Nobre)
 - [Cherlyson Cunha de Medeiros](https://npco2.ufersa.edu.br/equipe) - cherlyson.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador José Francismar de Medeiros)
@@ -117,7 +117,7 @@ verificação do cálculo da necessidade de gesso agrícola".
 - [Marcelo Augusto Costa Lima](https://openalex.org/A5151015788) - marcelo.lima@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água, orientadora Jeane Cruz Portela)
 - [Mayk Henrique Gomes de Oliveira](https://orcid.org/0000-0002-5030-1819) - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientadora Jeane Cruz Portela)
 
-### [Discentes do PGFITO (6)](https://sigaa.ufersa.edu.br/sigaa/public/programa/alunos.jsf?lc=pt_BR&id=111)
+### [Discentes do PGFITO (6)](https://ppgfito.ufersa.edu.br/)
 
 - [Ali Othman](https://ppgfito.ufersa.edu.br/2024/02/22/estudante-da-siria-escolhe-ufersa-para-doutoramento-em-fitotecnia) - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia, orientador Nildo da Silva Dias, estresse hídrico em plantas)
 - [Fabio Jackson da Costa Vieira](https://openalex.org/A5065584671) - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia, orientador Reginaldo Gomes Nobre)
