@@ -100,24 +100,24 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 ### Docentes (3)
 
-- [Francisco Vanies da Silva Sá](http://lattes.cnpq.br/3124956990830922) - vanies@servidor.uepb.edu.br (UEPB, Departamento de Agrárias e Exatas, Doutorado em Fitotecnia pela UFERSA, ecofisiologia vegetal e tolerância a estresses hídrico e salino)
+- [Francisco Vanies da Silva Sá](https://ppgmsa.ufersa.edu.br/equipe/corpo-docente) - vanies@servidor.uepb.edu.br (UEPB, Departamento de Agrárias e Exatas, Doutorado em Fitotecnia pela UFERSA, ecofisiologia vegetal e tolerância a estresses hídrico e salino)
 - [Miguel Ferreira Neto](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1546177) - miguel@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado em Irrigação e Drenagem pela ESALQ/USP, pós-doutorado em Fisiologia Vegetal pela UFC, eficiência no uso de água e nutrientes, tolerância à salinidade e manejo de solos salinos e sódicos)
 - [Reginaldo Gomes Nobre](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1743293) - reginaldo.nobre@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, estresse salino e hídrico, manejo solo-água-planta, fruticultura, hortaliças e qualidade da água)
 
 ### Pesquisadora (1)
 
-- [Maria Valdiglezia de Mesquita Arruda](https://orcid.org/0000-0002-9239-4427) - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado em Agronomia/Fitotecnia pela UFERSA, pós-doutoranda PDJ/CNPq no PPG Fitotecnia)
+- [Maria Valdiglezia de Mesquita Arruda](https://repositorio.ufersa.edu.br/items/c819c7b1-e52f-4e1c-9366-c19299c264b1) - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado em Agronomia/Fitotecnia pela UFERSA, pós-doutoranda PDJ/CNPq no PPG Fitotecnia)
 
-### [Discentes do PPMSA (6)](https://ppgmsa.ufersa.edu.br/)
+### [Discentes do PPMSA (6)](https://sigaa.ufersa.edu.br/sigaa/public/programa/alunos.jsf?lc=pt_BR&id=701)
 
 - [Allysson Régis Praxedes Moreira](https://orcid.org/0009-0001-0189-8882) - allysson.moreira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador Reginaldo Gomes Nobre)
-- [Cherlyson Cunha de Medeiros](https://openalex.org/A5059856546) - cherlyson.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador José Francismar de Medeiros)
+- [Cherlyson Cunha de Medeiros](https://npco2.ufersa.edu.br/equipe) - cherlyson.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador José Francismar de Medeiros)
 - [Christian Douglas Michaud](https://orcid.org/0009-0007-0705-9733) - christian.michaud@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água, orientador Miguel Ferreira Neto)
 - [Fernanda Ramos de Medeiros](https://orcid.org/0000-0002-7497-7995) - fernanda.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador Reginaldo Gomes Nobre)
 - [Marcelo Augusto Costa Lima](https://openalex.org/A5151015788) - marcelo.lima@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água, orientadora Jeane Cruz Portela)
 - [Mayk Henrique Gomes de Oliveira](https://orcid.org/0000-0002-5030-1819) - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientadora Jeane Cruz Portela)
 
-### [Discentes do PGFITO (6)](https://ppgfito.ufersa.edu.br/)
+### [Discentes do PGFITO (6)](https://sigaa.ufersa.edu.br/sigaa/public/programa/alunos.jsf?lc=pt_BR&id=111)
 
 - [Ali Othman](https://ppgfito.ufersa.edu.br/2024/02/22/estudante-da-siria-escolhe-ufersa-para-doutoramento-em-fitotecnia) - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia, orientador Nildo da Silva Dias, estresse hídrico em plantas)
 - [Fabio Jackson da Costa Vieira](https://openalex.org/A5065584671) - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia, orientador Reginaldo Gomes Nobre)
