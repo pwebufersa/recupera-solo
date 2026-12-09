@@ -77,9 +77,10 @@ só é aceito quando já contém a plataforma, o build-tools e o cmdline-tools
 exigidos, para que nada seja instalado fora do repositório. A pasta fica fora do
 controle de versão.
 
-## Artigos, dados e registro
+## Artigo, dados e registro
 
-- `artigos_cientificos/usabilidade/`: minuta do artigo de usabilidade.
+- `artigo_cientifico/`: minuta do artigo de usabilidade, em
+  `RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx`.
 - `dados/`: planilha dos testes de usabilidade.
 - `registro_software/`: questionário do INPI em branco e preenchido.
 
@@ -95,7 +96,8 @@ verificação do cálculo da necessidade de gesso agrícola".
 - `comparacao/`: capturas e o `COMPARACAO.md`, com o site do Netlify preservado em
   `comparacao/site_original/`.
 - `app_android/`: gerador, instruções e APK publicado.
-- `artigos_cientificos/usabilidade/`: minuta do artigo de usabilidade.
+- `artigo_cientifico/`: minuta do artigo de usabilidade, em
+  `RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx`.
 - `dados/`: planilha dos testes de usabilidade.
 - `registro_software/`: documentação do registro no INPI.
 - Publicação: GitHub Pages, a partir de `codigo_fonte/`, e APK gerado pelo fluxo
