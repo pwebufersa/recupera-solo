@@ -109,6 +109,6 @@ Autoria do software, conforme o registro no INPI:
 - Mayk Henrique Gomes de Oliveira
 - Miguel Ferreira Neto
 - Nildo da Silva Dias
-- Reginaldo Gomes Nobre
+- [Reginaldo Gomes Nobre](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1743293)
 - Rita de Cássia do Nascimento Medeiros-Sá
 - Thiago Rodrigues de Sá
