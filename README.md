@@ -94,13 +94,13 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 ### Orientação e apoio (2)
 
-- Nildo da Silva Dias - nildo@ufersa.edu.br (orientação)
-- Francisco de Assis Pereira Vasconcelos de Arruda - xico@ufersa.edu.br (apoio)
+- Nildo da Silva Dias - nildo@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, orientação)
+- Francisco de Assis Pereira Vasconcelos de Arruda - xico@ufersa.edu.br (Departamento de Ciências Exatas e Tecnologia da Informação, Doutorado, apoio)
 
 ### Docentes (3)
 
-- Francisco Vanies da Silva Sá - vanies@servidor.uepb.edu.br (UEPB)
-- Miguel Ferreira Neto - miguel@ufersa.edu.br
+- Francisco Vanies da Silva Sá - vanies@servidor.uepb.edu.br (UEPB, Departamento de Agrárias e Exatas, Doutorado)
+- Miguel Ferreira Neto - miguel@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
 - Reginaldo Gomes Nobre - reginaldo.nobre@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
 
 ### Pesquisadora (1)
@@ -109,17 +109,17 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 ### Discentes do PPMSA (6)
 
-- Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br
-- Cherlyson Cunha de Medeiros - cherlyson.medeiros@alunos.ufersa.edu.br
-- Christian Douglas Michaud - christian.michaud@alunos.ufersa.edu.br
-- Fernanda Ramos de Medeiros - fernanda.medeiros@alunos.ufersa.edu.br
-- Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br
-- Mayk Henrique Gomes de Oliveira - mayk.oliveira@alunos.ufersa.edu.br
+- Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
+- Cherlyson Cunha de Medeiros - cherlyson.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
+- Christian Douglas Michaud - christian.michaud@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água)
+- Fernanda Ramos de Medeiros - fernanda.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
+- Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água)
+- Mayk Henrique Gomes de Oliveira - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
 
 ### Discentes do PGFITO (5)
 
-- Ali Othman - ali.othman@alunos.ufersa.edu.br
-- Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br
-- Lucas Rodrigues Bezerra da Silva - lucas.silva95234@alunos.ufersa.edu.br
-- Rita de Cássia do Nascimento Medeiros-Sá - rita.medeiros-sa@alunos.ufersa.edu.br
-- Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br
+- Ali Othman - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
+- Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
+- Lucas Rodrigues Bezerra da Silva - lucas.silva95234@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
+- Rita de Cássia do Nascimento Medeiros-Sá - rita.medeiros-sa@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
+- Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
