@@ -86,6 +86,7 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 - Planilha dos testes: [Planilha_testes_usabilidade_RECUPERA-SOLO.xlsx](dados/Planilha_testes_usabilidade_RECUPERA-SOLO.xlsx).
 - Questionário do INPI em branco: [Questionario_INPI_registro_programa_de_computador_em_branco.docx](registro_software/Questionario_INPI_registro_programa_de_computador_em_branco.docx).
 - Questionário do INPI preenchido: [Questionario_INPI_registro_programa_de_computador_RECUPERA-SOLO_preenchido.docx](registro_software/Questionario_INPI_registro_programa_de_computador_RECUPERA-SOLO_preenchido.docx).
+- Texto extraído das imagens do SIGAA: [texto_extraido.txt](registro_software/texto_extraido.txt).
 
 O artigo atual é a minuta "RECUPERA-SOLO no manejo de solos sódicos: usabilidade e
 verificação do cálculo da necessidade de gesso agrícola".
@@ -120,7 +121,7 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 - Ali Othman - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
 - Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
-- [Leonardo Angelo Mendonça](https://assecom.ufersa.edu.br/2025/10/28/pesquisa-da-ufersa-propoe-aprimora-cultivo-sustentavel-do-melao-no-semiarido-potiguar) - A informar (Mestrado em Fitotecnia, matrícula 2025110144, orientador Nildo da Silva Dias, pesquisa melão em sistema semi-hidropônico com água salina e ativo biodegradável)
+- Leonardo Angelo Mendonça - A informar (Mestrado em Fitotecnia, matrícula 2025110144, orientador Nildo da Silva Dias, pesquisa melão em sistema semi-hidropônico com água salina e ativo biodegradável)
 - [Lucas Rodrigues Bezerra da Silva](https://orcid.org/0009-0002-4819-2710) - lucas.silva95234@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
 - [Rita de Cássia do Nascimento Medeiros-Sá](https://orcid.org/0009-0001-4828-4829) - rita.medeiros-sa@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
 - Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
