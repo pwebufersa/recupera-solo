@@ -104,6 +104,10 @@ Docentes:
 - Nildo da Silva Dias - nildo@ufersa.edu.br
 - Reginaldo Gomes Nobre - reginaldo.nobre@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
 
+Pesquisadora:
+
+- Maria Valdiglezia de Mesquita Arruda - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, pós-doutoranda)
+
 Discentes do PPMSA:
 
 - Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br
