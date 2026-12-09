@@ -94,32 +94,32 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 ### Orientação e apoio (2)
 
-- Nildo da Silva Dias - nildo@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, orientação)
-- Francisco de Assis Pereira Vasconcelos de Arruda - xico@ufersa.edu.br (Departamento de Ciências Exatas e Tecnologia da Informação, Doutorado, apoio)
+- [Nildo da Silva Dias](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1505717) - nildo@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, orientação)
+- [Francisco de Assis Pereira Vasconcelos de Arruda](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1817174) - xico@ufersa.edu.br (Departamento de Ciências Exatas e Tecnologia da Informação, Doutorado, apoio)
 
 ### Docentes (3)
 
-- Francisco Vanies da Silva Sá - vanies@servidor.uepb.edu.br (UEPB, Departamento de Agrárias e Exatas, Doutorado)
-- Miguel Ferreira Neto - miguel@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
-- Reginaldo Gomes Nobre - reginaldo.nobre@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
+- [Francisco Vanies da Silva Sá](http://lattes.cnpq.br/3124956990830922) - vanies@servidor.uepb.edu.br (UEPB, Departamento de Agrárias e Exatas, Doutorado)
+- [Miguel Ferreira Neto](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1546177) - miguel@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
+- [Reginaldo Gomes Nobre](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1743293) - reginaldo.nobre@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
 
 ### Pesquisadora (1)
 
-- Maria Valdiglezia de Mesquita Arruda - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, pós-doutoranda)
+- [Maria Valdiglezia de Mesquita Arruda](https://orcid.org/0000-0002-9239-4427) - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, pós-doutoranda)
 
 ### Discentes do PPMSA (6)
 
 - Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
 - Cherlyson Cunha de Medeiros - cherlyson.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
-- Christian Douglas Michaud - christian.michaud@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água)
-- Fernanda Ramos de Medeiros - fernanda.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
+- [Christian Douglas Michaud](https://orcid.org/0009-0007-0705-9733) - christian.michaud@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água)
+- [Fernanda Ramos de Medeiros](https://orcid.org/0000-0002-7497-7995) - fernanda.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
 - Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água)
-- Mayk Henrique Gomes de Oliveira - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
+- [Mayk Henrique Gomes de Oliveira](https://orcid.org/0000-0002-5030-1819) - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
 
 ### Discentes do PGFITO (5)
 
 - Ali Othman - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
 - Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
-- Lucas Rodrigues Bezerra da Silva - lucas.silva95234@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
-- Rita de Cássia do Nascimento Medeiros-Sá - rita.medeiros-sa@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
+- [Lucas Rodrigues Bezerra da Silva](https://orcid.org/0009-0002-4819-2710) - lucas.silva95234@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
+- [Rita de Cássia do Nascimento Medeiros-Sá](https://orcid.org/0009-0001-4828-4829) - rita.medeiros-sa@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
 - Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
