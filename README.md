@@ -121,7 +121,7 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 - Ali Othman - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
 - Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
-- Leonardo Angelo Mendonça - A informar (Mestrado em Fitotecnia, matrícula 2025110144, orientador Nildo da Silva Dias, pesquisa melão em sistema semi-hidropônico com água salina e ativo biodegradável)
+- Leonardo Angelo Mendonça - leonardo.mendonca@alunos.ufersa.edu.br (Mestrado em Fitotecnia, matrícula 2025110144, orientador Nildo da Silva Dias, pesquisa melão em sistema semi-hidropônico com água salina e ativo biodegradável)
 - [Lucas Rodrigues Bezerra da Silva](https://orcid.org/0009-0002-4819-2710) - lucas.silva95234@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
 - [Rita de Cássia do Nascimento Medeiros-Sá](https://orcid.org/0009-0001-4828-4829) - rita.medeiros-sa@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
 - Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
