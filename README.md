@@ -116,10 +116,11 @@ verificação do cálculo da necessidade de gesso agrícola".
 - Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água)
 - [Mayk Henrique Gomes de Oliveira](https://orcid.org/0000-0002-5030-1819) - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
 
-### Discentes do PGFITO (5)
+### Discentes do PGFITO (6)
 
 - Ali Othman - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
 - Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
+- Leonardo Angelo Mendonça - A informar (Mestrado em Fitotecnia)
 - [Lucas Rodrigues Bezerra da Silva](https://orcid.org/0009-0002-4819-2710) - lucas.silva95234@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
 - [Rita de Cássia do Nascimento Medeiros-Sá](https://orcid.org/0009-0001-4828-4829) - rita.medeiros-sa@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
 - Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
