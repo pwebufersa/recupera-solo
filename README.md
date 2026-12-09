@@ -79,18 +79,15 @@ controle de versão.
 
 ## Artigos, dados e registro
 
-- `artigos/usabilidade/`: minuta do artigo de usabilidade.
-- `artigos/sistema_agrotec/`: artigo de desenvolvimento do sistema, com fonte em
-  Markdown, docx e figuras.
+- `artigos_cientificos/usabilidade/`: minuta do artigo de usabilidade.
+- `artigos_cientificos/sistema_agrotec/`: artigo de desenvolvimento do sistema, com
+  fonte em Markdown, docx e figuras.
 - `dados/`: planilha dos testes de usabilidade.
 - `registro_software/`: questionário do INPI em branco e preenchido.
-- `modelo_agrotec/`: gerador do modelo da Revista Agropecuária Técnica (AGROTEC/UFPB).
-  O gerador lê o Markdown de `artigos/sistema_agrotec/` e grava o docx na mesma pasta.
 
 O artigo atual é a minuta "RECUPERA-SOLO no manejo de solos sódicos: usabilidade e
 verificação do cálculo da necessidade de gesso agrícola". O artigo da AGROTEC, sobre
-o desenvolvimento do sistema, permanece como registro da versão anterior e como
-referência de formatação para a revista.
+o desenvolvimento do sistema, permanece como registro da versão anterior.
 
 ## Estrutura
 
@@ -101,10 +98,9 @@ referência de formatação para a revista.
 - `comparacao/`: capturas e o `COMPARACAO.md`, com o site do Netlify preservado em
   `comparacao/site_original/`.
 - `app_android/`: gerador, instruções e APK publicado.
-- `artigos/usabilidade/`: minuta do artigo de usabilidade.
-- `artigos/sistema_agrotec/`: artigo AGROTEC, fonte em Markdown e figuras.
+- `artigos_cientificos/usabilidade/`: minuta do artigo de usabilidade.
+- `artigos_cientificos/sistema_agrotec/`: artigo AGROTEC, fonte em Markdown e figuras.
 - `dados/`: planilha dos testes de usabilidade.
-- `modelo_agrotec/`: gerador do modelo AGROTEC.
 - `registro_software/`: documentação do registro no INPI.
 - Publicação: GitHub Pages, a partir de `codigo_fonte/`, e APK gerado pelo fluxo
   **Aplicativo Android**. iOS exige macOS com Xcode.
