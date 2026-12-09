@@ -96,24 +96,27 @@ Orientação: Nildo da Silva Dias.
 
 Apoio: Francisco de Assis Pereira Vasconcelos de Arruda.
 
-Autoria do software:
+Docentes:
 
-- Ali Othman - ali.othman@alunos.ufersa.edu.br
+- Francisco de Assis Pereira Vasconcelos de Arruda - xico@ufersa.edu.br
+- Francisco Vanies da Silva Sá - vanies@servidor.uepb.edu.br (UEPB)
+- Miguel Ferreira Neto - miguel@ufersa.edu.br
+- Nildo da Silva Dias - nildo@ufersa.edu.br
+- Reginaldo Gomes Nobre - reginaldo.nobre@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
+
+Discentes do PPMSA:
+
 - Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br
 - Cherlyson Cunha de Medeiros - cherlyson.medeiros@alunos.ufersa.edu.br
 - Christian Douglas Michaud - christian.michaud@alunos.ufersa.edu.br
-- Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br
 - Fernanda Ramos de Medeiros - fernanda.medeiros@alunos.ufersa.edu.br
-- Francisco de Assis Pereira Vasconcelos de Arruda - xico@ufersa.edu.br
-- Francisco Vanies da Silva Sá - vanies@servidor.uepb.edu.br
-- Lucas Rodrigues Bezerra da Silva - lucas.silva95234@alunos.ufersa.edu.br
 - Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br
 - Mayk Henrique Gomes de Oliveira - mayk.oliveira@alunos.ufersa.edu.br
-- Miguel Ferreira Neto - miguel@ufersa.edu.br
-- Nildo da Silva Dias - nildo@ufersa.edu.br
-- Reginaldo Gomes Nobre
-  - Departamento de Ciências Agronômicas e Florestais
-  - Formação: Doutorado
-  - E-mail: reginaldo.nobre@ufersa.edu.br
+
+Discentes do PGFITO:
+
+- Ali Othman - ali.othman@alunos.ufersa.edu.br
+- Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br
+- Lucas Rodrigues Bezerra da Silva - lucas.silva95234@alunos.ufersa.edu.br
 - Rita de Cássia do Nascimento Medeiros-Sá - rita.medeiros-sa@alunos.ufersa.edu.br
 - Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br
