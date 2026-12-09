@@ -92,23 +92,22 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 ## Autoria
 
-Orientação: Nildo da Silva Dias.
+### Orientação e apoio (2)
 
-Apoio: Francisco de Assis Pereira Vasconcelos de Arruda.
+- Nildo da Silva Dias - nildo@ufersa.edu.br (orientação)
+- Francisco de Assis Pereira Vasconcelos de Arruda - xico@ufersa.edu.br (apoio)
 
-Docentes:
+### Docentes (3)
 
-- Francisco de Assis Pereira Vasconcelos de Arruda - xico@ufersa.edu.br
 - Francisco Vanies da Silva Sá - vanies@servidor.uepb.edu.br (UEPB)
 - Miguel Ferreira Neto - miguel@ufersa.edu.br
-- Nildo da Silva Dias - nildo@ufersa.edu.br
 - Reginaldo Gomes Nobre - reginaldo.nobre@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
 
-Pesquisadora:
+### Pesquisadora (1)
 
 - Maria Valdiglezia de Mesquita Arruda - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, pós-doutoranda)
 
-Discentes do PPMSA:
+### Discentes do PPMSA (6)
 
 - Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br
 - Cherlyson Cunha de Medeiros - cherlyson.medeiros@alunos.ufersa.edu.br
@@ -117,7 +116,7 @@ Discentes do PPMSA:
 - Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br
 - Mayk Henrique Gomes de Oliveira - mayk.oliveira@alunos.ufersa.edu.br
 
-Discentes do PGFITO:
+### Discentes do PGFITO (5)
 
 - Ali Othman - ali.othman@alunos.ufersa.edu.br
 - Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br
