@@ -1,0 +1,13 @@
+Xico - 09/12/2026:
+- Revisei a autoria no README (18 participantes, com e-mails, orientadores e links de perfil, priorizando link da ufersa).
+- Padronizei os nomes dos arquivos docx e xlsx com o prefixo recupera_solo.
+- Arrumei os metadados de todos os docx e xlsx.
+- Arrumei o artigo, ficou v0 e v1. Na v1 tem muitas marcas de revisão e comentários de conteúdo, conforme print.
+- No artigo, ajustei a voz passiva, inseri parágrafos de ligação e adicionei referências Richards (1954 - gesso) e Dellavalle e Walworth (2020), com DOI conferido para todas as que estao no artigo. Se nao tinha doi, usei crossref pra ver se existia.
+- Publiquei a Release v1.0.4 no github, link do site e APK anexado.
+- Revisei as frases órfans e coisas de formatação no artigo.
+- Revisei margens e detalhes de formatação, inclusive aumentei o brilho e contraste dos prints.
+
+Vejam a comparação das versões aqui.
+
+- Organizei os arquivos para o registro no inpi e inseri 1 autor. falta conferir quem é o autor de que...
