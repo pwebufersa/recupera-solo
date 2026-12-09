@@ -92,25 +92,25 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 ## Autoria
 
-Orientação: [Nildo da Silva Dias](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1505717).
+Orientação: Nildo da Silva Dias.
 
-Apoio: [Francisco de Assis Pereira Vasconcelos de Arruda](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1817174).
+Apoio: Francisco de Assis Pereira Vasconcelos de Arruda.
 
-Autoria do software, conforme o registro no INPI:
+Autoria do software:
 
-- Ali Othman
-- Allysson Régis Praxedes Moreira
-- Cherlyson Cunha de Medeiros
-- Christian Douglas Michaud
-- Fabio Jackson da Costa Vieira
-- Fernanda Ramos de Medeiros
-- Francisco de Assis Pereira Vasconcelos de Arruda
-- Francisco Vanies da Silva Sá
-- Lucas Rodrigues Bezerra da Silva
-- Marcelo Augusto Costa Lima
-- Mayk Henrique Gomes de Oliveira
-- Miguel Ferreira Neto
-- Nildo da Silva Dias
-- [Reginaldo Gomes Nobre](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1743293)
-- Rita de Cássia do Nascimento Medeiros-Sá
-- Thiago Rodrigues de Sá
+- Ali Othman - ali.othman@alunos.ufersa.edu.br
+- Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br
+- Cherlyson Cunha de Medeiros - cherlyson.medeiros@alunos.ufersa.edu.br
+- Christian Douglas Michaud - christian.michaud@alunos.ufersa.edu.br
+- Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br
+- Fernanda Ramos de Medeiros - fernanda.medeiros@alunos.ufersa.edu.br
+- Francisco de Assis Pereira Vasconcelos de Arruda - xico@ufersa.edu.br
+- Francisco Vanies da Silva Sá - vanies@servidor.uepb.edu.br
+- Lucas Rodrigues Bezerra da Silva - lucas.silva95234@alunos.ufersa.edu.br
+- Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br
+- Mayk Henrique Gomes de Oliveira - mayk.oliveira@alunos.ufersa.edu.br
+- Miguel Ferreira Neto - miguel@ufersa.edu.br
+- Nildo da Silva Dias - nildo@ufersa.edu.br
+- Reginaldo Gomes Nobre - reginaldo.nobre@ufersa.edu.br
+- Rita de Cássia do Nascimento Medeiros-Sá - rita.medeiros-sa@alunos.ufersa.edu.br
+- Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br
