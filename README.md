@@ -3,7 +3,7 @@
 Apoio à decisão para recuperação de solos sódicos: diagnóstico, corretivo, dose,
 custo e procedimento. Cálculo e orientação do professor Nildo Dias, preservados.
 
-Site e aplicativo Android (APK) com o mesmo conteúdo; o APK funciona sem
+Site e aplicativo Android (APK) com o mesmo conteúdo. O APK funciona sem
 internet.
 
 ## Abrir
@@ -15,10 +15,10 @@ internet.
 
 ## Usar
 
-1. "Usar exemplo" carrega um caso pronto; "Nova análise" limpa os campos.
-2. Informe os dados do solo; vírgula ou ponto nos decimais.
-3. Marque os corretivos e informe a pureza. Preço é opcional.
-4. "Gerar diagnóstico" mostra classificação, dose, custo e procedimento.
+1. O botão "Usar exemplo" carrega um caso pronto, e o botão "Nova análise" limpa os campos.
+2. Os dados do solo devem ser informados, com vírgula ou ponto nos decimais.
+3. Os corretivos devem ser marcados, e a pureza, informada. O preço é opcional.
+4. O botão "Gerar diagnóstico" mostra classificação, dose, custo e procedimento.
 
 ## Campos
 
