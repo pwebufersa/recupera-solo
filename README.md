@@ -82,17 +82,18 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 
 ## Artigo, dados e registro
 
-- Artigo, minuta: [recupera_solo_artigo_minuta.docx](artigo_cientifico/recupera_solo_artigo_minuta.docx).
-- Artigo, versão 1: [recupera_solo_artigo_v1.docx](artigo_cientifico/recupera_solo_artigo_v1.docx).
-- Artigo, versão 2, com revisões: [recupera_solo_artigo_v2.docx](artigo_cientifico/recupera_solo_artigo_v2.docx).
+- Artigo, minuta: [recupera_solo_artigo_minuta.docx](artigo_cientifico/recupera_solo_artigo_minuta.docx), original sem alterações.
+- Artigo, versão 1: [recupera_solo_artigo_v1.docx](artigo_cientifico/recupera_solo_artigo_v1.docx), revisão com alterações rastreadas.
+- Artigo, versão 2: [recupera_solo_artigo_v2.docx](artigo_cientifico/recupera_solo_artigo_v2.docx), revisão com alterações rastreadas e comentários de conteúdo.
 - Planilha dos testes: [recupera_solo_testes_usabilidade.xlsx](dados/recupera_solo_testes_usabilidade.xlsx).
 - Questionário do INPI em branco: [recupera_solo_inpi_em_branco.docx](registro_software/recupera_solo_inpi_em_branco.docx).
 - Questionário do INPI preenchido: [recupera_solo_inpi_preenchido.docx](registro_software/recupera_solo_inpi_preenchido.docx).
 - Texto extraído das imagens do SIGAA: [texto_extraido.txt](registro_software/texto_extraido.txt).
 
 O artigo trata da usabilidade do RECUPERA-SOLO e da verificação do cálculo da
-necessidade de gesso agrícola. A versão 2 reúne as revisões de texto e os
-comentários de conteúdo.
+necessidade de gesso agrícola. A minuta permanece como original. A versão 1 traz
+as alterações rastreadas. A versão 2 acrescenta os comentários de conteúdo, sem
+aceitar as revisões.
 
 ## Autoria
 
