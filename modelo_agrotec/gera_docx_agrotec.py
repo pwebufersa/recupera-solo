@@ -25,7 +25,13 @@ SAIDA = PASTA / "RECUPERA-SOLO - Artigo AGROTEC.docx"
 
 SECOES = {"Resumo", "Abstract", "1 Introdução", "2 Material e Métodos",
           "3 Resultados e Discussão", "4 Conclusão", "Referências"}
+SUBSECOES = {"2.1", "2.2", "2.3", "2.4", "2.5", "2.6",
+             "3.1", "3.2", "3.3", "3.4"}
 FONTE = "Times New Roman"
+DESENHO = ".//" + qn("w:drawing")
+CENTRO = WD_ALIGN_PARAGRAPH.CENTER
+ESQUERDA = WD_ALIGN_PARAGRAPH.LEFT
+DIREITA = WD_ALIGN_PARAGRAPH.RIGHT
 
 
 def formatar_fonte(run, tamanho, negrito=None):
@@ -57,33 +63,27 @@ def formatar_paragrafo(paragrafo, tamanho=12, alinhamento=WD_ALIGN_PARAGRAPH.JUS
 
 def captions(paragrafo, palavra, tamanho=10):
     """Reescreve a legenda com o prefixo em negrito."""
-    texto = paragrafo.text.strip()
-    resto = texto[len(palavra):].lstrip(" -")
+    resto = paragrafo.text.strip()[len(palavra):].lstrip(" -")
     for run in list(paragrafo.runs):
         run._element.getparent().remove(run._element)
-    inicio = paragrafo.add_run(palavra)
-    formatar_fonte(inicio, tamanho, True)
+    formatar_fonte(paragrafo.add_run(palavra), tamanho, True)
     if resto:
-        corpo = paragrafo.add_run(" - " + resto)
-        formatar_fonte(corpo, tamanho, False)
+        formatar_fonte(paragrafo.add_run(" - " + resto), tamanho, False)
 
 
 def bordas_tabela(tabela):
     """Aplica apenas linhas horizontais, sem linhas verticais."""
-    propriedades = tabela._tbl.tblPr
     bordas = OxmlElement("w:tblBorders")
-    for lado, espessura in (("top", 8), ("bottom", 8), ("insideH", 4)):
+    for lado, espessura in (("top", 8), ("bottom", 8), ("insideH", 4),
+                            ("left", None), ("right", None), ("insideV", None)):
         linha = OxmlElement(f"w:{lado}")
-        linha.set(qn("w:val"), "single")
-        linha.set(qn("w:sz"), str(espessura))
-        linha.set(qn("w:space"), "0")
-        linha.set(qn("w:color"), "000000")
+        linha.set(qn("w:val"), "single" if espessura else "nil")
+        if espessura:
+            linha.set(qn("w:sz"), str(espessura))
+            linha.set(qn("w:space"), "0")
+            linha.set(qn("w:color"), "000000")
         bordas.append(linha)
-    for lado in ("left", "right", "insideV"):
-        linha = OxmlElement(f"w:{lado}")
-        linha.set(qn("w:val"), "nil")
-        bordas.append(linha)
-    propriedades.append(bordas)
+    tabela._tbl.tblPr.append(bordas)
 
 
 def ajustar_tabela(tabela, larguras, numericas=()):
@@ -100,30 +100,38 @@ def ajustar_tabela(tabela, larguras, numericas=()):
     layout = OxmlElement("w:tblLayout")
     layout.set(qn("w:type"), "fixed")
     propriedades.append(layout)
+
     for grade, largura in zip(tabela._tbl.tblGrid.gridCol_lst, larguras):
         grade.w = largura
-    for indice, coluna in enumerate(tabela.columns):
-        coluna.width = larguras[indice]
-    for numero, linha in enumerate(tabela.rows):
-        for indice, celula in enumerate(linha.cells):
-            celula.width = larguras[indice]
-            for paragrafo in celula.paragraphs:
-                alinhamento = WD_ALIGN_PARAGRAPH.RIGHT if indice in numericas else WD_ALIGN_PARAGRAPH.LEFT
-                if numero == 0:
-                    alinhamento = WD_ALIGN_PARAGRAPH.CENTER
-                formatar_paragrafo(paragrafo, tamanho=10, alinhamento=alinhamento,
-                                   recuo=0, antes=1, depois=1)
-            if numero == 0:
-                for paragrafo in celula.paragraphs:
-                    for run in paragrafo.runs:
-                        formatar_fonte(run, 10, True)
+    for coluna, largura in zip(tabela.columns, larguras):
+        coluna.width = largura
+
+    colunas_numericas = set(numericas)
+    ultima = len(tabela.rows) - 1
 
     for numero, linha in enumerate(tabela.rows):
+        cabecalho = numero == 0
+
+        for indice, celula in enumerate(linha.cells):
+            celula.width = larguras[indice]
+
+            if cabecalho:
+                alinhamento = CENTRO
+            elif indice in colunas_numericas:
+                alinhamento = DIREITA
+            else:
+                alinhamento = ESQUERDA
+
+            for paragrafo in celula.paragraphs:
+                formatar_paragrafo(paragrafo, tamanho=10, alinhamento=alinhamento,
+                                   recuo=0, antes=1, depois=1,
+                                   negrito=True if cabecalho else None)
+
         propriedades = linha._tr.get_or_add_trPr()
         propriedades.append(OxmlElement("w:cantSplit"))
-        if numero == 0:
+        if cabecalho:
             propriedades.append(OxmlElement("w:tblHeader"))
-        if numero < len(tabela.rows) - 1:
+        if numero < ultima:
             for celula in linha.cells:
                 for paragrafo in celula.paragraphs:
                     paragrafo.paragraph_format.keep_with_next = True
@@ -131,7 +139,7 @@ def ajustar_tabela(tabela, larguras, numericas=()):
 
 def numerar_paginas(secao):
     rodape = secao.footer.paragraphs[0]
-    rodape.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    rodape.alignment = DIREITA
     campo = OxmlElement("w:fldSimple")
     campo.set(qn("w:instr"), "PAGE")
     run = OxmlElement("w:r")
@@ -160,8 +168,8 @@ def ajustar_figuras(documento):
         forma.width = largura
         forma.height = int(largura * proporcao)
     for paragrafo in documento.paragraphs:
-        if paragrafo._p.findall(".//" + qn("w:drawing")):
-            formatar_paragrafo(paragrafo, alinhamento=WD_ALIGN_PARAGRAPH.CENTER, recuo=0)
+        if paragrafo._p.find(DESENHO) is not None:
+            formatar_paragrafo(paragrafo, alinhamento=CENTRO, recuo=0)
 
 
 def montar():
@@ -169,14 +177,11 @@ def montar():
     documento = Document(SAIDA)
 
     secao = documento.sections[0]
-    secao.page_width = Cm(21)
-    secao.page_height = Cm(29.7)
-    secao.top_margin = Cm(2.0)
-    secao.bottom_margin = Cm(2.0)
-    secao.left_margin = Cm(2.5)
-    secao.right_margin = Cm(2.5)
-    secao.header_distance = Cm(1.0)
-    secao.footer_distance = Cm(1.0)
+    for atributo, valor in (("page_width", 21), ("page_height", 29.7),
+                            ("top_margin", 2.0), ("bottom_margin", 2.0),
+                            ("left_margin", 2.5), ("right_margin", 2.5),
+                            ("header_distance", 1.0), ("footer_distance", 1.0)):
+        setattr(secao, atributo, Cm(valor))
 
     normal = documento.styles["Normal"]
     normal.font.name = FONTE
@@ -187,67 +192,52 @@ def montar():
 
     for indice, paragrafo in enumerate(documento.paragraphs):
         texto = paragrafo.text.strip()
+
         if indice == 0:
-            formatar_paragrafo(paragrafo, alinhamento=WD_ALIGN_PARAGRAPH.CENTER,
-                               recuo=0, negrito=True, depois=6)
-            continue
-        if indice == 1:
-            formatar_paragrafo(paragrafo, alinhamento=WD_ALIGN_PARAGRAPH.CENTER,
-                               recuo=0, depois=2)
-            continue
-        if texto.startswith("1 Universidade Federal"):
-            formatar_paragrafo(paragrafo, tamanho=10, alinhamento=WD_ALIGN_PARAGRAPH.CENTER,
+            formatar_paragrafo(paragrafo, alinhamento=CENTRO, recuo=0,
+                               negrito=True, depois=6)
+        elif indice == 1:
+            formatar_paragrafo(paragrafo, alinhamento=CENTRO, recuo=0, depois=2)
+        elif texto.startswith("1 Universidade Federal"):
+            formatar_paragrafo(paragrafo, tamanho=10, alinhamento=CENTRO,
                                recuo=0, depois=12)
-            continue
-        if texto == "RECUPERA-SOLO: A DECISION SUPPORT SYSTEM FOR SODIC SOIL RECLAMATION":
-            formatar_paragrafo(paragrafo, alinhamento=WD_ALIGN_PARAGRAPH.CENTER,
-                               recuo=0, negrito=True, antes=12, depois=6)
-            continue
-        if texto in SECOES:
-            formatar_paragrafo(paragrafo, alinhamento=WD_ALIGN_PARAGRAPH.CENTER,
-                               recuo=0, negrito=True, antes=12, depois=6, juntar=True)
+        elif texto == "RECUPERA-SOLO: A DECISION SUPPORT SYSTEM FOR SODIC SOIL RECLAMATION":
+            formatar_paragrafo(paragrafo, alinhamento=CENTRO, recuo=0,
+                               negrito=True, antes=12, depois=6)
+        elif texto in SECOES:
+            formatar_paragrafo(paragrafo, alinhamento=CENTRO, recuo=0,
+                               negrito=True, antes=12, depois=6, juntar=True)
             em_referencias = texto == "Referências"
             apos_resumo = texto in {"Resumo", "Abstract"}
-            continue
-        if texto[:3] in ("2.1", "2.2", "2.3", "2.4", "2.5", "2.6",
-                         "3.1", "3.2", "3.3", "3.4"):
-            formatar_paragrafo(paragrafo, alinhamento=WD_ALIGN_PARAGRAPH.LEFT,
-                               recuo=0, negrito=True, antes=6, depois=3, juntar=True)
-            continue
-        if texto.startswith("Tabela"):
-            formatar_paragrafo(paragrafo, tamanho=10, alinhamento=WD_ALIGN_PARAGRAPH.CENTER,
+        elif texto[:3] in SUBSECOES:
+            formatar_paragrafo(paragrafo, alinhamento=ESQUERDA, recuo=0,
+                               negrito=True, antes=6, depois=3, juntar=True)
+        elif texto.startswith("Tabela"):
+            formatar_paragrafo(paragrafo, tamanho=10, alinhamento=CENTRO,
                                recuo=0, antes=6, depois=3, juntar=True)
             captions(paragrafo, texto.split(" - ")[0])
-            continue
-        if texto.startswith("Figura"):
-            formatar_paragrafo(paragrafo, tamanho=10, alinhamento=WD_ALIGN_PARAGRAPH.CENTER,
+        elif texto.startswith("Figura"):
+            formatar_paragrafo(paragrafo, tamanho=10, alinhamento=CENTRO,
                                recuo=0, antes=3, depois=3)
             captions(paragrafo, texto.split(" - ")[0])
-            continue
-        if texto.startswith("Fonte:"):
-            formatar_paragrafo(paragrafo, tamanho=10, alinhamento=WD_ALIGN_PARAGRAPH.LEFT,
+        elif texto.startswith("Fonte:"):
+            formatar_paragrafo(paragrafo, tamanho=10, alinhamento=ESQUERDA,
                                recuo=0, depois=6)
-            continue
-        if em_referencias:
-            formatar_paragrafo(paragrafo, alinhamento=WD_ALIGN_PARAGRAPH.LEFT,
-                               recuo=0, depois=6)
-            continue
-        if texto.startswith("Palavras-chave") or texto.startswith("Keywords"):
+        elif em_referencias:
+            formatar_paragrafo(paragrafo, alinhamento=ESQUERDA, recuo=0, depois=6)
+        elif texto.startswith(("Palavras-chave", "Keywords")):
             formatar_paragrafo(paragrafo, recuo=0, antes=6, depois=6,
-                               alinhamento=WD_ALIGN_PARAGRAPH.LEFT)
+                               alinhamento=ESQUERDA)
             rotulo = "Palavras-chave:" if texto.startswith("Palavras") else "Keywords:"
             resto = texto[len(rotulo):].strip()
             for run in list(paragrafo.runs):
                 run._element.getparent().remove(run._element)
-            inicio = paragrafo.add_run(rotulo + " ")
-            formatar_fonte(inicio, 12, True)
-            corpo = paragrafo.add_run(resto)
-            formatar_fonte(corpo, 12, False)
-            continue
-        if apos_resumo:
+            formatar_fonte(paragrafo.add_run(rotulo + " "), 12, True)
+            formatar_fonte(paragrafo.add_run(resto), 12, False)
+        elif apos_resumo:
             formatar_paragrafo(paragrafo, recuo=0)
-            continue
-        formatar_paragrafo(paragrafo)
+        else:
+            formatar_paragrafo(paragrafo)
 
     ajustar_tabela(documento.tables[0], [Cm(6.4), Cm(3.8), Cm(2.9), Cm(2.9)], numericas=(2, 3))
     ajustar_tabela(documento.tables[1], [Cm(3.0), Cm(3.4), Cm(1.8), Cm(1.8),

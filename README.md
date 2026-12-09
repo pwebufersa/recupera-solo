@@ -77,6 +77,19 @@ só é aceito quando já contém a plataforma, o build-tools e o cmdline-tools
 exigidos, para que nada seja instalado fora do repositório. A pasta fica fora do
 controle de versão.
 
+## Artigos e registro
+
+- `artigo_cientifico/`: minuta do artigo de usabilidade, com a planilha dos testes.
+- `modelo_agrotec/`: artigo de desenvolvimento do sistema e o gerador do modelo da
+  Revista Agropecuária Técnica (AGROTEC/UFPB).
+- `registro_software/`: questionário do INPI em branco e preenchido.
+
+O artigo atual é a minuta "RECUPERA-SOLO no manejo de solos sódicos: usabilidade e
+verificação do cálculo da necessidade de gesso agrícola". O artigo da AGROTEC, sobre
+o desenvolvimento do sistema, permanece como modelo de formatação e registro da
+versão anterior. O documento em Markdown é a fonte do artigo da AGROTEC, e o docx é
+gerado por `modelo_agrotec/gera_docx_agrotec.py`.
+
 ## Estrutura
 
 - `codigo_fonte/`: `index.html`, `style.css`, `script.js` e `favicon.svg`, para
@@ -86,7 +99,9 @@ controle de versão.
 - `comparacao/`: capturas e o `COMPARACAO.md`, com o site do Netlify preservado em
   `comparacao/site_original/`.
 - `app_android/`: gerador, instruções e APK publicado.
-- `artigo_cientifico/`: artigo e figuras.
+- `artigo_cientifico/`: minuta do artigo de usabilidade e planilha dos testes.
+- `modelo_agrotec/`: artigo AGROTEC, fonte em Markdown, gerador e figuras.
+- `registro_software/`: documentação do registro no INPI.
 - Publicação: GitHub Pages, a partir de `codigo_fonte/`, e APK gerado pelo fluxo
   **Aplicativo Android**. iOS exige macOS com Xcode.
 - Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
