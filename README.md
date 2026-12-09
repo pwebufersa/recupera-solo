@@ -68,7 +68,7 @@ No exemplo: gesso R$ 28.415,15/ha e enxofre R$ 86.843,13/ha.
 `npm ci` instala as dependências na raiz, e `npm test` roda os testes de cálculo
 e de navegador. Os testes estão em [calc.test.js](testes/calc.test.js) e
 [navegador.spec.js](testes/navegador.spec.js). O roteiro do teste com pessoas está
-em [Teste de uso.docx](<testes/RECUPERA-SOLO - Teste de uso.docx>).
+em [recupera_solo_teste_de_uso.docx](testes/recupera_solo_teste_de_uso.docx).
 
 ## Ferramentas
 
@@ -82,14 +82,17 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 
 ## Artigo, dados e registro
 
-- Artigo: [RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx](artigo_cientifico/RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx).
-- Planilha dos testes: [Planilha_testes_usabilidade_RECUPERA-SOLO.xlsx](dados/Planilha_testes_usabilidade_RECUPERA-SOLO.xlsx).
-- Questionário do INPI em branco: [Questionario_INPI_registro_programa_de_computador_em_branco.docx](registro_software/Questionario_INPI_registro_programa_de_computador_em_branco.docx).
-- Questionário do INPI preenchido: [Questionario_INPI_registro_programa_de_computador_RECUPERA-SOLO_preenchido.docx](registro_software/Questionario_INPI_registro_programa_de_computador_RECUPERA-SOLO_preenchido.docx).
+- Artigo, minuta: [recupera_solo_artigo_minuta.docx](artigo_cientifico/recupera_solo_artigo_minuta.docx).
+- Artigo, versão 1: [recupera_solo_artigo_v1.docx](artigo_cientifico/recupera_solo_artigo_v1.docx).
+- Artigo, versão 2, com revisões: [recupera_solo_artigo_v2.docx](artigo_cientifico/recupera_solo_artigo_v2.docx).
+- Planilha dos testes: [recupera_solo_testes_usabilidade.xlsx](dados/recupera_solo_testes_usabilidade.xlsx).
+- Questionário do INPI em branco: [recupera_solo_inpi_em_branco.docx](registro_software/recupera_solo_inpi_em_branco.docx).
+- Questionário do INPI preenchido: [recupera_solo_inpi_preenchido.docx](registro_software/recupera_solo_inpi_preenchido.docx).
 - Texto extraído das imagens do SIGAA: [texto_extraido.txt](registro_software/texto_extraido.txt).
 
-O artigo atual é a minuta "RECUPERA-SOLO no manejo de solos sódicos: usabilidade e
-verificação do cálculo da necessidade de gesso agrícola".
+O artigo trata da usabilidade do RECUPERA-SOLO e da verificação do cálculo da
+necessidade de gesso agrícola. A versão 2 reúne as revisões de texto e os
+comentários de conteúdo.
 
 ## Autoria
 
