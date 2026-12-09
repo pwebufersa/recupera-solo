@@ -103,6 +103,7 @@ Autoria do software, conforme o registro no INPI:
 - Cherlyson Cunha de Medeiros
 - Christian Douglas Michaud
 - Fernanda Ramos de Medeiros
+- Francisco de Assis Pereira Vasconcelos de Arruda
 - Francisco Vanies da Silva Sá
 - Lucas Rodrigues Bezerra da Silva
 - Marcelo Augusto Costa Lima
