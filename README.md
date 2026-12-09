@@ -78,6 +78,8 @@ só é aceito quando já contém a plataforma, o build-tools e o cmdline-tools
 exigidos, para que nada seja instalado fora do repositório. A pasta fica fora do
 controle de versão.
 
+Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
+
 ## Artigo, dados e registro
 
 - Artigo: [RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx](artigo_cientifico/RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx).
@@ -88,29 +90,25 @@ controle de versão.
 O artigo atual é a minuta "RECUPERA-SOLO no manejo de solos sódicos: usabilidade e
 verificação do cálculo da necessidade de gesso agrícola".
 
-## Estrutura
-
-- `codigo_fonte/`: [index.html](codigo_fonte/index.html),
-  [style.css](codigo_fonte/style.css), [script.js](codigo_fonte/script.js) e
-  [favicon.svg](codigo_fonte/favicon.svg), para upload direto e para o APK.
-- `testes/`: [testes de cálculo](testes/calc.test.js),
-  [testes de navegador](testes/navegador.spec.js),
-  [servidor local](testes/servidor.js) e
-  [roteiro do teste de uso](<testes/RECUPERA-SOLO - Teste de uso.docx>).
-- `comparacao/`: [COMPARACAO.md](comparacao/COMPARACAO.md),
-  [capturas](comparacao/) e [site original](comparacao/site_original/).
-- `app_android/`: [instruções](app_android/README.md),
-  [gerador](app_android/gerar_app_android.ps1) e
-  [APK](https://github.com/pwebufersa/recupera-solo/raw/main/app_android/RECUPERA-SOLO.apk).
-- `artigo_cientifico/`: [minuta do artigo](artigo_cientifico/RECUPERA-SOLO_usabilidade_solos_sodicos_minuta.docx).
-- `dados/`: [planilha dos testes](dados/Planilha_testes_usabilidade_RECUPERA-SOLO.xlsx).
-- `registro_software/`: [questionário em branco](registro_software/Questionario_INPI_registro_programa_de_computador_em_branco.docx)
-  e [questionário preenchido](registro_software/Questionario_INPI_registro_programa_de_computador_RECUPERA-SOLO_preenchido.docx).
-- Publicação: GitHub Pages, a partir de `codigo_fonte/`, e APK gerado pelo fluxo
-  **Aplicativo Android**. iOS exige macOS com Xcode.
-- Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
-
 ## Autoria
 
-Orientação: [Nildo Dias](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1505717) ·
-Apoio: [Francisco de Assis P. V. de Arruda](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1817174)
+Orientação: [Nildo da Silva Dias](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1505717).
+
+Apoio: [Francisco de Assis Pereira Vasconcelos de Arruda](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1817174).
+
+Autoria do software, conforme o registro no INPI:
+
+- Ali Othman
+- Allysson Régis Praxedes Moreira
+- Cherlyson Cunha de Medeiros
+- Christian Douglas Michaud
+- Fernanda Ramos de Medeiros
+- Francisco Vanies da Silva Sá
+- Lucas Rodrigues Bezerra da Silva
+- Marcelo Augusto Costa Lima
+- Mayk Henrique Gomes de Oliveira
+- Miguel Ferreira Neto
+- Nildo da Silva Dias
+- Reginaldo Gomes Nobre
+- Rita de Cássia do Nascimento Medeiros-Sá
+- Thiago Rodrigues de Sá
