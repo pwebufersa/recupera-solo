@@ -95,33 +95,33 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 ### Orientação e apoio (2)
 
-- [Nildo da Silva Dias](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1505717) - nildo@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, orientação)
-- [Francisco de Assis Pereira Vasconcelos de Arruda](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1817174) - xico@ufersa.edu.br (Departamento de Ciências Exatas e Tecnologia da Informação, Doutorado, apoio)
+- [Nildo da Silva Dias](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1505717) - nildo@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado em Agronomia pela ESALQ/USP, pós-doutorado na Universidade da Califórnia Riverside, Professor Titular e Vice-Reitor, bolsista de produtividade do CNPq, manejo da salinidade e conservação de solo e água, orientação)
+- [Francisco de Assis Pereira Vasconcelos de Arruda](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1817174) - xico@ufersa.edu.br (Departamento de Ciências Exatas e Tecnologia da Informação, Doutorado em Ciência da Computação pela UFCG, programação para internet, aplicativos móveis e processamento digital de imagens, apoio)
 
 ### Docentes (3)
 
-- [Francisco Vanies da Silva Sá](http://lattes.cnpq.br/3124956990830922) - vanies@servidor.uepb.edu.br (UEPB, Departamento de Agrárias e Exatas, Doutorado)
-- [Miguel Ferreira Neto](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1546177) - miguel@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
-- [Reginaldo Gomes Nobre](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1743293) - reginaldo.nobre@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado)
+- [Francisco Vanies da Silva Sá](http://lattes.cnpq.br/3124956990830922) - vanies@servidor.uepb.edu.br (UEPB, Departamento de Agrárias e Exatas, Doutorado em Fitotecnia pela UFERSA, ecofisiologia vegetal e tolerância a estresses hídrico e salino)
+- [Miguel Ferreira Neto](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1546177) - miguel@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado em Irrigação e Drenagem pela ESALQ/USP, pós-doutorado em Fisiologia Vegetal pela UFC, eficiência no uso de água e nutrientes, tolerância à salinidade e manejo de solos salinos e sódicos)
+- [Reginaldo Gomes Nobre](https://sigaa.ufersa.edu.br/sigaa/public/docente/portal.jsf?siape=1743293) - reginaldo.nobre@ufersa.edu.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, estresse salino e hídrico, manejo solo-água-planta, fruticultura, hortaliças e qualidade da água)
 
 ### Pesquisadora (1)
 
-- [Maria Valdiglezia de Mesquita Arruda](https://orcid.org/0000-0002-9239-4427) - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado, pós-doutoranda)
+- [Maria Valdiglezia de Mesquita Arruda](https://orcid.org/0000-0002-9239-4427) - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado em Agronomia/Fitotecnia pela UFERSA, pós-doutoranda PDJ/CNPq no PPG Fitotecnia)
 
 ### Discentes do PPMSA (6)
 
-- Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
-- Cherlyson Cunha de Medeiros - cherlyson.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
-- [Christian Douglas Michaud](https://orcid.org/0009-0007-0705-9733) - christian.michaud@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água)
-- [Fernanda Ramos de Medeiros](https://orcid.org/0000-0002-7497-7995) - fernanda.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
-- Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água)
-- [Mayk Henrique Gomes de Oliveira](https://orcid.org/0000-0002-5030-1819) - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água)
+- Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, matrícula 2026110234, orientador Reginaldo Gomes Nobre)
+- Cherlyson Cunha de Medeiros - cherlyson.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, matrícula 2026110243, orientador José Francismar de Medeiros)
+- [Christian Douglas Michaud](https://orcid.org/0009-0007-0705-9733) - christian.michaud@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água, matrícula 2025120628, orientador Miguel Ferreira Neto)
+- [Fernanda Ramos de Medeiros](https://orcid.org/0000-0002-7497-7995) - fernanda.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, matrícula 2025110386, orientador Reginaldo Gomes Nobre)
+- Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água, matrícula 2026110126, orientadora Jeane Cruz Portela)
+- [Mayk Henrique Gomes de Oliveira](https://orcid.org/0000-0002-5030-1819) - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, matrícula 2026110106, orientadora Jeane Cruz Portela)
 
 ### Discentes do PGFITO (6)
 
-- Ali Othman - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
-- Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
+- Ali Othman - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia, matrícula 2024110001, orientador Nildo da Silva Dias)
+- Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia, matrícula 2026120435, orientador Reginaldo Gomes Nobre)
 - Leonardo Angelo Mendonça - leonardo.mendonca@alunos.ufersa.edu.br (Mestrado em Fitotecnia, matrícula 2025110144, orientador Nildo da Silva Dias, pesquisa melão em sistema semi-hidropônico com água salina e ativo biodegradável)
-- [Lucas Rodrigues Bezerra da Silva](https://orcid.org/0009-0002-4819-2710) - lucas.silva95234@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
-- [Rita de Cássia do Nascimento Medeiros-Sá](https://orcid.org/0009-0001-4828-4829) - rita.medeiros-sa@alunos.ufersa.edu.br (Mestrado em Fitotecnia)
-- Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia)
+- [Lucas Rodrigues Bezerra da Silva](https://orcid.org/0009-0002-4819-2710) - lucas.silva95234@alunos.ufersa.edu.br (Mestrado em Fitotecnia, matrícula 2026120430, orientador Reginaldo Gomes Nobre)
+- [Rita de Cássia do Nascimento Medeiros-Sá](https://orcid.org/0009-0001-4828-4829) - rita.medeiros-sa@alunos.ufersa.edu.br (Mestrado em Fitotecnia, matrícula 2026110247, orientador José Francismar de Medeiros)
+- Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia, matrícula 2026120491, orientador Reginaldo Gomes Nobre)
