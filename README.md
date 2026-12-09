@@ -111,6 +111,9 @@ Autoria do software:
 - Mayk Henrique Gomes de Oliveira - mayk.oliveira@alunos.ufersa.edu.br
 - Miguel Ferreira Neto - miguel@ufersa.edu.br
 - Nildo da Silva Dias - nildo@ufersa.edu.br
-- Reginaldo Gomes Nobre - reginaldo.nobre@ufersa.edu.br
+- Reginaldo Gomes Nobre
+  - Departamento de Ciências Agronômicas e Florestais
+  - Formação: Doutorado
+  - E-mail: reginaldo.nobre@ufersa.edu.br
 - Rita de Cássia do Nascimento Medeiros-Sá - rita.medeiros-sa@alunos.ufersa.edu.br
 - Thiago Rodrigues de Sá - thiago.sa@alunos.ufersa.edu.br
