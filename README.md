@@ -87,7 +87,6 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 - Planilha dos testes: [recupera_solo_testes_usabilidade.xlsx](dados/recupera_solo_testes_usabilidade.xlsx).
 - Questionário do INPI em branco: [recupera_solo_inpi_em_branco.docx](registro_software/recupera_solo_inpi_em_branco.docx).
 - Questionário do INPI preenchido: [recupera_solo_inpi_preenchido.docx](registro_software/recupera_solo_inpi_preenchido.docx).
-- Texto extraído das imagens do SIGAA: [texto_extraido.txt](registro_software/texto_extraido.txt).
 
 O artigo trata da usabilidade do RECUPERA-SOLO e da verificação do cálculo da
 necessidade de gesso agrícola. O arquivo v0 permanece como original. A versão 1
