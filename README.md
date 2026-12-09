@@ -108,16 +108,16 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 
 - [Allysson Régis Praxedes Moreira](https://orcid.org/0009-0001-0189-8882) - allysson.moreira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador Reginaldo Gomes Nobre)
 - [Cherlyson Cunha de Medeiros](https://npco2.ufersa.edu.br/equipe) - cherlyson.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador José Francismar de Medeiros)
-- [Christian Douglas Michaud](https://orcid.org/0009-0007-0705-9733) - christian.michaud@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água, orientador Miguel Ferreira Neto)
+- [Christian Douglas Michaud](https://orcid.org/0009-0007-0705-9733) - christian.michaud@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água, orientador Miguel Ferreira Neto, linha de tratamento e uso agrícola de resíduos e seus impactos no solo e água)
 - [Fernanda Ramos de Medeiros](https://orcid.org/0000-0002-7497-7995) - fernanda.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador Reginaldo Gomes Nobre)
 - [Marcelo Augusto Costa Lima](https://openalex.org/A5151015788) - marcelo.lima@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água, orientadora Jeane Cruz Portela)
-- [Mayk Henrique Gomes de Oliveira](https://orcid.org/0000-0002-5030-1819) - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientadora Jeane Cruz Portela)
+- [Mayk Henrique Gomes de Oliveira](https://orcid.org/0000-0002-5030-1819) - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientadora Jeane Cruz Portela, linha de modelagem ambiental e manejo do solo e água, mestrado anterior com adsorvente de resíduos de carnaúba)
 
 ### [Discentes do PGFITO (6)](https://ppgfito.ufersa.edu.br/)
 
 - [Ali Othman](https://ppgfito.ufersa.edu.br/2024/02/22/estudante-da-siria-escolhe-ufersa-para-doutoramento-em-fitotecnia) - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia, orientador Nildo da Silva Dias, estresse hídrico em plantas)
-- [Fabio Jackson da Costa Vieira](https://openalex.org/A5065584671) - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia, orientador Reginaldo Gomes Nobre)
+- [Fabio Jackson da Costa Vieira](https://openalex.org/A5065584671) - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia, orientador Reginaldo Gomes Nobre, linha de conservação do solo e água, produção anterior sobre abelhas)
 - [Leonardo Angelo Mendonça](https://orcid.org/0009-0004-8617-5203) - leonardo.mendonca@alunos.ufersa.edu.br (Mestrado em Fitotecnia, orientador Nildo da Silva Dias, pesquisa melão em sistema semi-hidropônico com água salina e ativo biodegradável)
 - [Lucas Rodrigues Bezerra da Silva](https://orcid.org/0009-0002-4819-2710) - lucas.silva95234@alunos.ufersa.edu.br (Mestrado em Fitotecnia, orientador Reginaldo Gomes Nobre)
 - [Rita de Cássia do Nascimento Medeiros-Sá](https://orcid.org/0009-0001-4828-4829) - rita.medeiros-sa@alunos.ufersa.edu.br (Mestrado em Fitotecnia, orientador José Francismar de Medeiros)
-- [Thiago Rodrigues de Sá](https://openalex.org/A5007334134) - thiago.sa@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia, orientador Reginaldo Gomes Nobre)
+- [Thiago Rodrigues de Sá](https://openalex.org/A5007334134) - thiago.sa@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia, orientador Reginaldo Gomes Nobre, linha de conservação do solo e água, dissertação anterior sobre sementes de jambu)
