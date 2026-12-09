@@ -20,8 +20,9 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt
 
 PASTA = Path(__file__).resolve().parent
-ORIGEM = PASTA / "artigo_agrotec.md"
-SAIDA = PASTA / "RECUPERA-SOLO - Artigo AGROTEC.docx"
+CONTEUDO = PASTA.parent / "artigos" / "sistema_agrotec"
+ORIGEM = CONTEUDO / "artigo_agrotec.md"
+SAIDA = CONTEUDO / "RECUPERA-SOLO - Artigo AGROTEC.docx"
 
 SECOES = {"Resumo", "Abstract", "1 Introdução", "2 Material e Métodos",
           "3 Resultados e Discussão", "4 Conclusão", "Referências"}
@@ -173,7 +174,7 @@ def ajustar_figuras(documento):
 
 
 def montar():
-    subprocess.run(["pandoc", ORIGEM.name, "-o", str(SAIDA)], check=True, cwd=PASTA)
+    subprocess.run(["pandoc", ORIGEM.name, "-o", str(SAIDA)], check=True, cwd=CONTEUDO)
     documento = Document(SAIDA)
 
     secao = documento.sections[0]
