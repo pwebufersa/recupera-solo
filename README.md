@@ -80,14 +80,11 @@ controle de versão.
 ## Artigos, dados e registro
 
 - `artigos_cientificos/usabilidade/`: minuta do artigo de usabilidade.
-- `artigos_cientificos/sistema_agrotec/`: artigo de desenvolvimento do sistema, com
-  fonte em Markdown, docx e figuras.
 - `dados/`: planilha dos testes de usabilidade.
 - `registro_software/`: questionário do INPI em branco e preenchido.
 
 O artigo atual é a minuta "RECUPERA-SOLO no manejo de solos sódicos: usabilidade e
-verificação do cálculo da necessidade de gesso agrícola". O artigo da AGROTEC, sobre
-o desenvolvimento do sistema, permanece como registro da versão anterior.
+verificação do cálculo da necessidade de gesso agrícola".
 
 ## Estrutura
 
@@ -99,7 +96,6 @@ o desenvolvimento do sistema, permanece como registro da versão anterior.
   `comparacao/site_original/`.
 - `app_android/`: gerador, instruções e APK publicado.
 - `artigos_cientificos/usabilidade/`: minuta do artigo de usabilidade.
-- `artigos_cientificos/sistema_agrotec/`: artigo AGROTEC, fonte em Markdown e figuras.
 - `dados/`: planilha dos testes de usabilidade.
 - `registro_software/`: documentação do registro no INPI.
 - Publicação: GitHub Pages, a partir de `codigo_fonte/`, e APK gerado pelo fluxo
