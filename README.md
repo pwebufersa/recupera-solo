@@ -108,7 +108,7 @@ verificação do cálculo da necessidade de gesso agrícola".
 
 - [Maria Valdiglezia de Mesquita Arruda](https://orcid.org/0000-0002-9239-4427) - valdigleziaarruda@yahoo.com.br (Departamento de Ciências Agronômicas e Florestais, Doutorado em Agronomia/Fitotecnia pela UFERSA, pós-doutoranda PDJ/CNPq no PPG Fitotecnia)
 
-### Discentes do PPMSA (6)
+### [Discentes do PPMSA (6)](https://ppgmsa.ufersa.edu.br/)
 
 - Allysson Régis Praxedes Moreira - allysson.moreira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador Reginaldo Gomes Nobre)
 - Cherlyson Cunha de Medeiros - cherlyson.medeiros@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientador José Francismar de Medeiros)
@@ -117,7 +117,7 @@ verificação do cálculo da necessidade de gesso agrícola".
 - Marcelo Augusto Costa Lima - marcelo.lima@alunos.ufersa.edu.br (Mestrado em Manejo de Solo e Água, orientadora Jeane Cruz Portela)
 - [Mayk Henrique Gomes de Oliveira](https://orcid.org/0000-0002-5030-1819) - mayk.oliveira@alunos.ufersa.edu.br (Doutorado em Manejo de Solo e Água, orientadora Jeane Cruz Portela)
 
-### Discentes do PGFITO (6)
+### [Discentes do PGFITO (6)](https://ppgfito.ufersa.edu.br/)
 
 - Ali Othman - ali.othman@alunos.ufersa.edu.br (Doutorado em Agronomia e Fitotecnia, orientador Nildo da Silva Dias)
 - Fabio Jackson da Costa Vieira - fabio.vieira19957@alunos.ufersa.edu.br (Mestrado em Fitotecnia, orientador Reginaldo Gomes Nobre)
