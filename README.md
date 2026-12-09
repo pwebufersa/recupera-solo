@@ -102,6 +102,7 @@ Autoria do software, conforme o registro no INPI:
 - Allysson Régis Praxedes Moreira
 - Cherlyson Cunha de Medeiros
 - Christian Douglas Michaud
+- Fabio Jackson da Costa Vieira
 - Fernanda Ramos de Medeiros
 - Francisco de Assis Pereira Vasconcelos de Arruda
 - Francisco Vanies da Silva Sá
