@@ -87,10 +87,6 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 - Questionário do INPI em branco: [recupera_solo_inpi_em_branco.docx](registro_software/recupera_solo_inpi_em_branco.docx).
 - Questionário do INPI preenchido: [recupera_solo_inpi_preenchido.docx](registro_software/recupera_solo_inpi_preenchido.docx).
 
-O artigo trata da usabilidade do RECUPERA-SOLO e da verificação do cálculo da
-necessidade de gesso agrícola. A versão 1 reúne as alterações rastreadas e os
-comentários de conteúdo, sem aceitar as revisões.
-
 ## Autoria
 
 ### Orientação e apoio (2)
