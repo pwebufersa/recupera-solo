@@ -11,6 +11,8 @@ internet.
 - Site: <https://pwebufersa.github.io/recupera-solo/>
 - APK: [RECUPERA-SOLO.apk](https://github.com/pwebufersa/recupera-solo/raw/main/app_android/RECUPERA-SOLO.apk),
   com [instruções do aplicativo](app_android/README.md).
+- Relatório da Chamada Pepe Mujica: <https://pwebufersa.github.io/recupera-solo/relatorio_chamada_pepe_mujica.html>,
+  com os documentos oficiais da chamada.
 - Original, por registro histórico: <https://dapper-flan-955869.netlify.app/>
 
 ## Usar
@@ -83,6 +85,7 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 ## Artigo, dados e registro
 
 - Artigo: [recupera_solo_artigo_v1.docx](artigo_cientifico/recupera_solo_artigo_v1.docx), revisão com alterações rastreadas e comentários de conteúdo.
+- Relatório da chamada: [relatorio_chamada_pepe_mujica.html](https://pwebufersa.github.io/recupera-solo/relatorio_chamada_pepe_mujica.html), com edital, retificações, resultado final, FAQ e calendário da pós-graduação.
 - Planilha dos testes: [recupera_solo_testes_usabilidade.xlsx](dados/recupera_solo_testes_usabilidade.xlsx).
 - Questionário do INPI em branco: [recupera_solo_inpi_em_branco.docx](registro_software/recupera_solo_inpi_em_branco.docx).
 - Questionário do INPI preenchido: [recupera_solo_inpi_preenchido.docx](registro_software/recupera_solo_inpi_preenchido.docx).

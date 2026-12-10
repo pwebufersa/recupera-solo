@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "codigo_fonte/**"
+      - "artigo_cientifico/relatorio_chamada_pepe_mujica.html"
+      - "artigo_cientifico/*.pdf"
       - ".github/workflows/paginas.yml"
   workflow_dispatch:
 
@@ -27,8 +29,18 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/configure-pages@v6
+      - name: Preparar o site
+        run: |
+          mkdir -p _site
+          cp -r codigo_fonte/. _site/
+          cp artigo_cientifico/relatorio_chamada_pepe_mujica.html _site/
+          cp artigo_cientifico/edital_cnpq_02_2026_prosul_pepe_mujica.pdf _site/
+          cp artigo_cientifico/retificacao_0*_cnpq_02_2026.pdf _site/
+          cp artigo_cientifico/resultado_final_cnpq_02_2026.pdf _site/
+          cp artigo_cientifico/faq_cnpq_02_2026.pdf _site/
+          cp artigo_cientifico/calendario_proppg_2027.pdf _site/
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: codigo_fonte
+          path: _site
       - id: deploy
         uses: actions/deploy-pages@v5
