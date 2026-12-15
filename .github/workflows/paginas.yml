@@ -31,12 +31,12 @@ jobs:
         run: |
           mkdir -p _site
           cp -r codigo_fonte/. _site/
-          cp artigo_cientifico/relatorio_chamada_pepe_mujica.html _site/
-          cp artigo_cientifico/edital_cnpq_02_2026_prosul_pepe_mujica.pdf _site/
-          cp artigo_cientifico/retificacao_0*_cnpq_02_2026.pdf _site/
-          cp artigo_cientifico/resultado_final_cnpq_02_2026.pdf _site/
-          cp artigo_cientifico/faq_cnpq_02_2026.pdf _site/
-          cp artigo_cientifico/calendario_proppg_2027.pdf _site/
+          cp artigo_cientifico/chamada_pepe_mujica/relatorio_chamada_pepe_mujica.html _site/
+          cp artigo_cientifico/chamada_pepe_mujica/edital_cnpq_02_2026_prosul_pepe_mujica.pdf _site/
+          cp artigo_cientifico/chamada_pepe_mujica/retificacao_0*_cnpq_02_2026.pdf _site/
+          cp artigo_cientifico/chamada_pepe_mujica/resultado_final_cnpq_02_2026.pdf _site/
+          cp artigo_cientifico/chamada_pepe_mujica/faq_cnpq_02_2026.pdf _site/
+          cp artigo_cientifico/chamada_pepe_mujica/calendario_proppg_2027.pdf _site/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

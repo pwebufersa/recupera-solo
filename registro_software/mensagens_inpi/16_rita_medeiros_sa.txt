@@ -1,0 +1,23 @@
+Para: rita.medeiros-sa@alunos.ufersa.edu.br
+Assunto: UFERSA - Dados para registro do RECUPERA-SOLO no INPI
+
+Olá, Rita Medeiros-Sá,
+
+Vamos registrar o RECUPERA-SOLO (https://github.com/pwebufersa/recupera-solo) no INPI, então preciso dos seguintes dados:
+
+Nome completo: Rita de Cássia do Nascimento Medeiros-Sá
+CPF: 
+Nacionalidade: 
+Estado civil: 
+Profissão: Mestranda em Fitotecnia
+Endereço residencial (rua, número, bairro, CEP, cidade, estado e país): 
+
+A resposta deve ser enviada neste e-mail.
+
+Atenciosamente,
+
+-- 
+Francisco de Assis P. V. de Arruda (xico@ufersa.edu.br)
+Doutor em Ciência da Computação - UFCG
+Prof. Associado 2 - SIAPE 1817174 - DCETI - CMA - UFERSA Angicos
+Tutor da EJ Turing Tecnologia

@@ -84,9 +84,9 @@ Diferenças em relação ao original: [COMPARACAO.md](comparacao/COMPARACAO.md).
 
 ## Artigo, dados e registro
 
-- Artigo: [recupera_solo_artigo_v1.docx](artigo_cientifico/recupera_solo_artigo_v1.docx), revisão com alterações rastreadas e comentários de conteúdo.
+- Artigo: [recupera_solo_artigo_v3.docx](artigo_cientifico/recupera_solo_artigo_v3.docx), versão mais recente com alterações rastreadas e comentários. Versões anteriores: [v0](artigo_cientifico/versoes/recupera_solo_artigo_v0.docx) e [v1](artigo_cientifico/versoes/recupera_solo_artigo_v1.docx).
 - Relatório da chamada: [relatorio_chamada_pepe_mujica.html](https://pwebufersa.github.io/recupera-solo/relatorio_chamada_pepe_mujica.html), com edital, retificações, resultado final, FAQ e calendário da pós-graduação.
-- Planilha dos testes: [recupera_solo_testes_usabilidade.xlsx](dados/recupera_solo_testes_usabilidade.xlsx).
+- Planilha dos testes: [recupera_solo_testes_uso.xlsx](artigo_cientifico/recupera_solo_testes_uso.xlsx).
 - Questionário do INPI em branco: [recupera_solo_inpi_em_branco.docx](registro_software/recupera_solo_inpi_em_branco.docx).
 - Questionário do INPI preenchido: [recupera_solo_inpi_preenchido.docx](registro_software/recupera_solo_inpi_preenchido.docx).
 

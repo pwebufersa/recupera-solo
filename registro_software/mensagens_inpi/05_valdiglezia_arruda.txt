@@ -1,0 +1,23 @@
+Para: valdigleziaarruda@yahoo.com.br
+Assunto: UFERSA - Dados para registro do RECUPERA-SOLO no INPI
+
+Olá, Valdiglezia Arruda,
+
+Vamos registrar o RECUPERA-SOLO (https://github.com/pwebufersa/recupera-solo) no INPI, então preciso dos seguintes dados:
+
+Nome completo: Maria Valdiglezia de Mesquita Arruda
+CPF: 
+Nacionalidade: 
+Estado civil: 
+Profissão: Pesquisadora de pós-doutorado do PPG Fitotecnia da UFERSA
+Endereço residencial (rua, número, bairro, CEP, cidade, estado e país): 
+
+A resposta deve ser enviada neste e-mail.
+
+Atenciosamente,
+
+-- 
+Francisco de Assis P. V. de Arruda (xico@ufersa.edu.br)
+Doutor em Ciência da Computação - UFCG
+Prof. Associado 2 - SIAPE 1817174 - DCETI - CMA - UFERSA Angicos
+Tutor da EJ Turing Tecnologia
