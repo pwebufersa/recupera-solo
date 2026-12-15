@@ -466,7 +466,7 @@ function Copiar-Arquivos {
 }
 
 function Atualizar-Versao {
-    param([string]$Gradle)
+    param([string]$Gradle, [string]$VersaoBuildTools)
 
     if (-not (Test-Path $Gradle)) { Falhar "build.gradle nao encontrado: $Gradle" }
 
@@ -476,7 +476,42 @@ function Atualizar-Versao {
 
     $texto = $texto -replace 'versionCode\s+\d+', ("versionCode " + $VersionCode)
     $texto = $texto -replace 'versionName\s+"[^"]+"', ('versionName "' + $Versao + '"')
+    # Sem buildToolsVersion explicito o AGP usa a versao padrao dele, que pode
+    # ser diferente da instalada pelo script e baixar um pacote extra.
+    if ($texto -match 'buildToolsVersion\s*=') {
+        $texto = $texto -replace 'buildToolsVersion\s*=\s*"[^"]*"', ('buildToolsVersion = "' + $VersaoBuildTools + '"')
+    }
+    elseif ($texto -match 'compileSdk\s*=\s*[^\r\n]+') {
+        $texto = $texto -replace '(compileSdk\s*=\s*[^\r\n]+)', ('$1' + "`n    buildToolsVersion = `"$VersaoBuildTools`"")
+    }
     Salvar-Texto $Gradle $texto
+}
+
+function Fixar-BuildTools {
+    param([string]$Android, [string]$VersaoBuildTools)
+
+    $raiz = Join-Path $Android "build.gradle"
+    if (-not (Test-Path $raiz)) { Falhar "build.gradle raiz nao encontrado: $raiz" }
+
+    $marcador = "// buildToolsVersion fixado pelo gerador"
+    $bloco = @"
+$marcador
+subprojects { subprojeto ->
+    ['com.android.application', 'com.android.library'].each { idPlugin ->
+        subprojeto.plugins.withId(idPlugin) {
+            subprojeto.android.buildToolsVersion = "$VersaoBuildTools"
+        }
+    }
+}
+"@
+    $texto = [IO.File]::ReadAllText($raiz)
+    if ($texto -match [regex]::Escape($marcador)) {
+        $texto = [regex]::Replace($texto, '(?s)// buildToolsVersion fixado pelo gerador.*$', $bloco.TrimEnd())
+    }
+    else {
+        $texto = $texto.TrimEnd() + "`n`n" + $bloco
+    }
+    Salvar-Texto $raiz $texto
 }
 
 function Criar-Projeto {
@@ -564,7 +599,11 @@ function Criar-Projeto {
         if ($LASTEXITCODE -ne 0) { Falhar "Falha ao sincronizar o projeto Android." }
 
         $gradle = Join-Path $android "app\build.gradle"
-        Atualizar-Versao $gradle
+        $buildTools = Achar-BuildTools
+        if (-not $buildTools) { Falhar "build-tools ausente." }
+        $versaoBuildTools = Split-Path -Leaf $buildTools
+        Atualizar-Versao $gradle $versaoBuildTools
+        Fixar-BuildTools -Android $android -VersaoBuildTools $versaoBuildTools
 
         $variaveis = Join-Path $android "variables.gradle"
         if (Test-Path $variaveis) {
