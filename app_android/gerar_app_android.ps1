@@ -198,7 +198,8 @@ function Achar-NodeGlobal {
 
     $versao = (Chamar -Caminho $comando.Source -Argumentos @("-p", "process.versions.node")).Texto
     if (-not $versao) { return $null }
-    if ([int]$versao.Split('.')[0] -lt 22) { return $null }
+    # O Capacitor CLI 9 exige Node.js 24 ou superior.
+    if ([int]$versao.Split('.')[0] -lt 24) { return $null }
 
     return [pscustomobject]@{ Pasta = $pasta; Versao = $versao }
 }
@@ -311,8 +312,8 @@ function Verificar-Node {
     if (-not (Test-Path $nodeExe)) { Falhar "Node.js ausente em $Node; as ferramentas devem ser instaladas novamente." }
 
     $maior = (Chamar -Caminho $nodeExe -Argumentos @("-p", "process.versions.node.split('.')[0]")).Texto
-    if (-not $maior -or [int]$maior -lt 22) {
-        Falhar "Node.js 22 ou superior e necessario. Versao encontrada: $maior."
+    if (-not $maior -or [int]$maior -lt 24) {
+        Falhar "Node.js 24 ou superior e necessario. Versao encontrada: $maior."
     }
 }
 
