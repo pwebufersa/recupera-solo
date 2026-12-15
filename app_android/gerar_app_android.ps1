@@ -35,12 +35,8 @@ $UrlNodeIndice = "https://nodejs.org/dist/index.json"
 $UrlRepoAndroid = "https://dl.google.com/android/repository/repository2-3.xml"
 $UrlJdk = "https://api.adoptium.net/v3/info/available_releases"
 
-# Nivel da API do Android e decisao do projeto, nao versao de ferramenta:
-# acompanha o compileSdk e o targetSdk declarados em app/android/variables.gradle.
-$AndroidApi = $null
-
-# O repositorio do Android e baixado uma vez e serve as tres consultas:
-# plataforma, build-tools e cmdline-tools.
+# O repositorio do Android e baixado uma vez e serve as consultas de
+# build-tools e cmdline-tools.
 $RepoAndroid = $null
 
 function Escrever {
@@ -117,14 +113,6 @@ function Obter-RepositorioAndroid {
 function Obter-Versoes {
     param([string]$Padrao)
     return [regex]::Matches((Obter-RepositorioAndroid), $Padrao) | ForEach-Object { $_.Groups[1].Value }
-}
-
-function Resolver-AndroidApi {
-    # A plataforma mais recente vem do repositorio oficial do Android.
-    $versoes = Obter-Versoes 'path="platforms;android-(\d+)"' |
-        ForEach-Object { [int]$_ } | Sort-Object -Descending -Unique
-    if (-not $versoes) { Falhar "Nenhuma plataforma no repositorio do Android." }
-    return ($versoes | Select-Object -First 1)
 }
 
 function Resolver-BuildTools {
@@ -227,8 +215,6 @@ function Achar-JdkGlobal {
 }
 
 function Achar-SdkGlobal {
-    param([int]$Api)
-
     $candidatos = @()
     if ($env:ANDROID_HOME) { $candidatos += $env:ANDROID_HOME }
     if ($env:ANDROID_SDK_ROOT) { $candidatos += $env:ANDROID_SDK_ROOT }
@@ -236,8 +222,7 @@ function Achar-SdkGlobal {
 
     foreach ($candidato in $candidatos) {
         if (-not $candidato -or -not (Test-Path $candidato)) { continue }
-        if (-not (Test-Path (Join-Path $candidato "platform-tools"))) { continue }
-        if (-not (Test-Path (Join-Path $candidato "platforms\android-$Api\android.jar"))) { continue }
+        if (-not (Test-Path (Join-Path $candidato "platform-tools\adb.exe"))) { continue }
         if (-not (Test-Path (Join-Path $candidato "cmdline-tools\latest\bin\sdkmanager.bat"))) { continue }
         if (-not (Achar-BuildTools -RaizSdk $candidato)) { continue }
         return $candidato
@@ -346,16 +331,18 @@ function Instalar-Sdk {
 
     # O cmdline-tools 19 usa ponto e virgula; o 20 em diante usa barra.
     $versaoBuildTools = Resolver-BuildTools
-    Escrever "Instalando platform-tools, Android $AndroidApi e build-tools $versaoBuildTools."
-    $instalacao = Chamar -Caminho $sdkManager -Argumentos @("--sdk_root=$Sdk", "platform-tools", "platforms;android-$AndroidApi", "build-tools;$versaoBuildTools")
+    Escrever "Instalando platform-tools e build-tools $versaoBuildTools."
+    $instalacao = Chamar -Caminho $sdkManager -Argumentos @("--sdk_root=$Sdk", "platform-tools", "build-tools;$versaoBuildTools")
     $buildTools = Achar-BuildTools
-    if (-not $buildTools) {
-        $instalacao = Chamar -Caminho $sdkManager -Argumentos @("--sdk_root=$Sdk", "platform-tools", "platforms/android-$AndroidApi", "build-tools/$versaoBuildTools")
+    $temPlatformTools = Test-Path (Join-Path $Sdk "platform-tools\adb.exe")
+    if (-not $buildTools -or -not $temPlatformTools) {
+        $instalacao = Chamar -Caminho $sdkManager -Argumentos @("--sdk_root=$Sdk", "platform-tools", "build-tools/$versaoBuildTools")
         $buildTools = Achar-BuildTools
+        $temPlatformTools = Test-Path (Join-Path $Sdk "platform-tools\adb.exe")
     }
-    if (-not $buildTools) {
+    if (-not $buildTools -or -not $temPlatformTools) {
         Escrever $instalacao.Texto
-        Falhar "O sdkmanager terminou sem instalar o build-tools."
+        Falhar "O sdkmanager terminou sem instalar platform-tools ou build-tools."
     }
 }
 
@@ -363,7 +350,7 @@ function Garantir-Android {
     param([string]$Api)
 
     $versaoPlataforma = $Api
-    if ([int]$Api -eq 37) { $versaoPlataforma = "37.0" }
+    if ($versaoPlataforma -eq "37") { $versaoPlataforma = "37.0" }
 
     $marcador = Join-Path $Sdk "platforms\android-$versaoPlataforma\android.jar"
     if (Test-Path $marcador) { return }
@@ -410,18 +397,16 @@ function Instalar-Ferramentas {
         Escrever "JDK $feature local em $Jdk"
     }
 
-    if (-not $AndroidApi) { $script:AndroidApi = Resolver-AndroidApi }
-
-    # O SDK global so e aceito quando ja contem tudo o que o build usa, para
-    # que nenhum pacote seja instalado fora do repositorio.
-    $sdkGlobal = Achar-SdkGlobal -Api $AndroidApi
+    # O SDK global so e aceito quando ja contem a base usada pelo build. A
+    # plataforma exigida pelo projeto e instalada depois, ao ler variables.gradle.
+    $sdkGlobal = Achar-SdkGlobal
     if ($sdkGlobal) {
         $script:Sdk = $sdkGlobal
         Escrever "Android SDK global em $Sdk"
     }
     else {
         Gravar-Licencas
-        if (-not (Achar-BuildTools) -or -not (Test-Path (Join-Path $Sdk "platforms\android-$AndroidApi\android.jar"))) {
+        if (-not (Achar-BuildTools) -or -not (Test-Path (Join-Path $Sdk "platform-tools\adb.exe"))) {
             Instalar-Sdk
         }
     }
@@ -434,8 +419,8 @@ function Instalar-Ferramentas {
     if (-not (Test-Path (Join-Path $Jdk "bin\java.exe"))) { Falhar "JDK ausente." }
     $buildTools = Achar-BuildTools
     if (-not $buildTools) { Falhar "build-tools ausente." }
-    if (-not (Test-Path (Join-Path $Sdk "platforms\android-$AndroidApi\android.jar"))) { Falhar "Android $AndroidApi ausente." }
-    Escrever "SDK pronto: build-tools $(Split-Path -Leaf $buildTools), Android $AndroidApi."
+    if (-not (Test-Path (Join-Path $Sdk "platform-tools\adb.exe"))) { Falhar "platform-tools ausente." }
+    Escrever "SDK pronto: build-tools $(Split-Path -Leaf $buildTools)."
 
     Instalar-Node
     Verificar-Node
@@ -584,7 +569,7 @@ function Criar-Projeto {
         $variaveis = Join-Path $android "variables.gradle"
         if (Test-Path $variaveis) {
             $texto = [IO.File]::ReadAllText($variaveis)
-            if ($texto -match 'compileSdkVersion\s*=\s*(\d+)') { Garantir-Android -Api $Matches[1] }
+            if ($texto -match 'compileSdkVersion\s*=\s*(\d+(?:\.\d+)?)') { Garantir-Android -Api $Matches[1] }
         }
 
         Salvar-Texto (Join-Path $android "local.properties") ("sdk.dir=" + ($Sdk -replace '\\', '/') + "`n")
