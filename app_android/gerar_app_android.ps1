@@ -361,7 +361,10 @@ function Instalar-Sdk {
 function Garantir-Android {
     param([string]$Api)
 
-    $marcador = Join-Path $Sdk "platforms\android-$Api\android.jar"
+    $versaoPlataforma = $Api
+    if ([int]$Api -eq 37) { $versaoPlataforma = "37.0" }
+
+    $marcador = Join-Path $Sdk "platforms\android-$versaoPlataforma\android.jar"
     if (Test-Path $marcador) { return }
 
     $sdkManager = Join-Path $Sdk "cmdline-tools\latest\bin\sdkmanager.bat"
@@ -370,9 +373,10 @@ function Garantir-Android {
     $env:JAVA_HOME = $Jdk
     Gravar-Licencas
     Escrever "Instalando a plataforma Android $Api exigida pelo projeto."
-    $plataforma = Chamar -Caminho $sdkManager -Argumentos @("--sdk_root=$Sdk", "platforms;android-$Api")
+    $pacotePlataforma = "platforms;android-$versaoPlataforma"
+    $plataforma = Chamar -Caminho $sdkManager -Argumentos @("--sdk_root=$Sdk", $pacotePlataforma)
     if (-not (Test-Path $marcador)) {
-        $plataforma = Chamar -Caminho $sdkManager -Argumentos @("--sdk_root=$Sdk", "platforms/android-$Api")
+        $plataforma = Chamar -Caminho $sdkManager -Argumentos @("--sdk_root=$Sdk", "platforms/android-$versaoPlataforma")
     }
     if (-not (Test-Path $marcador)) {
         Escrever $plataforma.Texto
@@ -515,13 +519,13 @@ function Criar-Projeto {
     # O sharp 0.32 do @capacitor/assets baixa o libvips pelo script de instalacao,
     # que o npm recente bloqueia por padrao. O 0.33 traz o binario como dependencia
     # opcional e funciona mesmo com o script bloqueado.
-    $pacote = Get-Content $packageJson -Raw | ConvertFrom-Json
-    if (-not $pacote.PSObject.Properties["overrides"]) {
-        $pacote | Add-Member -NotePropertyName overrides -NotePropertyValue ([pscustomobject]@{})
+    $pacoteNpm = Get-Content $packageJson -Raw | ConvertFrom-Json
+    if (-not $pacoteNpm.PSObject.Properties["overrides"]) {
+        $pacoteNpm | Add-Member -NotePropertyName overrides -NotePropertyValue ([pscustomobject]@{})
     }
-    if ($pacote.overrides.sharp -ne "^0.33.5") {
-        $pacote.overrides | Add-Member -NotePropertyName sharp -NotePropertyValue "^0.33.5" -Force
-        Salvar-Texto $packageJson (($pacote | ConvertTo-Json -Depth 8) + "`n")
+    if ($pacoteNpm.overrides.sharp -ne "^0.33.5") {
+        $pacoteNpm.overrides | Add-Member -NotePropertyName sharp -NotePropertyValue "^0.33.5" -Force
+        Salvar-Texto $packageJson (($pacoteNpm | ConvertTo-Json -Depth 8) + "`n")
     }
 
     $config = Join-Path $App "capacitor.config.json"
