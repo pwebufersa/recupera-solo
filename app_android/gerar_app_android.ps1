@@ -569,21 +569,12 @@ function Criar-Projeto {
 
     Push-Location $App
     try {
-        $cli = Join-Path $App "node_modules\@capacitor\cli"
-        $assetsPacote = Join-Path $App "node_modules\@capacitor\assets"
-        if ((Test-Path $cli) -and (Test-Path $assetsPacote)) {
-            Escrever "Dependencias do Capacitor vindas do cache."
-            & $npm install --prefer-offline --no-audit --no-fund
-            if ($LASTEXITCODE -ne 0) { Falhar "Falha ao instalar as dependencias do Capacitor." }
-        }
-        else {
-            Escrever "Instalando as dependencias mais recentes do Capacitor."
-            & $npm install --prefer-offline --no-audit --no-fund "@capacitor/core@latest" "@capacitor/cli@latest" "@capacitor/android@latest" "@capacitor/status-bar@latest" "@capacitor/share@latest" "@capacitor/splash-screen@latest"
-            if ($LASTEXITCODE -ne 0) { Falhar "Falha ao instalar as dependencias do Capacitor." }
+        Escrever "Instalando ou atualizando as dependencias mais recentes do Capacitor."
+        & $npm install --prefer-online --no-audit --no-fund "@capacitor/core@latest" "@capacitor/cli@latest" "@capacitor/android@latest" "@capacitor/status-bar@latest" "@capacitor/share@latest" "@capacitor/splash-screen@latest"
+        if ($LASTEXITCODE -ne 0) { Falhar "Falha ao instalar as dependencias do Capacitor." }
 
-            & $npm install --prefer-offline --no-audit --no-fund --save-dev "@capacitor/assets@latest"
-            if ($LASTEXITCODE -ne 0) { Falhar "Falha ao instalar o @capacitor/assets." }
-        }
+        & $npm install --prefer-online --no-audit --no-fund --save-dev "@capacitor/assets@latest"
+        if ($LASTEXITCODE -ne 0) { Falhar "Falha ao instalar o @capacitor/assets." }
 
         $android = Join-Path $App "android"
         if (-not (Test-Path (Join-Path $android "app\build.gradle"))) {
