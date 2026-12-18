@@ -40,5 +40,24 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+      - name: Aguardar o artefato do Pages
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const limite = Date.now() + 120000
+            while (Date.now() < limite) {
+              const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                run_id: context.runId,
+                per_page: 100
+              })
+              if (data.artifacts.some((artefato) => artefato.name === 'github-pages' && !artefato.expired)) {
+                core.info('Artefato github-pages disponivel.')
+                return
+              }
+              await new Promise((resolve) => setTimeout(resolve, 2000))
+            }
+            core.setFailed('O artefato github-pages nao ficou disponivel em 120 s.')
       - id: deploy
         uses: actions/deploy-pages@v5
